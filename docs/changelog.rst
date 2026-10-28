@@ -10,6 +10,17 @@ Changelog for the AI Developer Hub
 
 AI developer tutorials are available at the :doc:`AI Developer Hub <./index>`.
 
+Version 17.0
+============
+
+Added
+------
+
+*  New inference tutorials:
+
+   * :doc:`Zero-shot time-series forecasting on AMD EPYC CPUs <./notebooks/inference/timestral_amd_cpu_tutorial>`
+   * :doc:`Zero-shot time-series forecasting on AMD Instinct GPUs <./notebooks/inference/timestral_amd_tutorial>`
+
 Version 16.0
 ============
 
