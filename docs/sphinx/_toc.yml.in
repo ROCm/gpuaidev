@@ -56,7 +56,7 @@ subtrees:
       - file: notebooks/inference/agentic_ai_profiling.ipynb
         title: Profiling and optimizing an AI agent on AMD Instinct GPUs
       - file: notebooks/inference/timestral_amd_tutorial.ipynb
-        title: Zero-shot time-series forecasting on AMD Instinct GPUs
+        title: Timestral - Zero-Shot Time-Series Forecasting on AMD
 
     - file: notebooks/fine_tune/index.rst
       title: Fine-tuning tutorials

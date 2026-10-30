@@ -18,7 +18,7 @@ Added
 
 *  New inference tutorial:
 
-   * :doc:`Zero-shot time-series forecasting on AMD Instinct GPUs <./notebooks/inference/timestral_amd_tutorial>`
+   * :doc:`Timestral - Zero-Shot Time-Series Forecasting on AMD <./notebooks/inference/timestral_amd_tutorial>`
 
 Version 16.0
 ============
