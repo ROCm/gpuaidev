@@ -13,7 +13,6 @@ It leverages popular machine learning frameworks on AMD GPUs.
 
 .. admonition:: What's New
  
-   * Added :doc:`Zero-shot time-series forecasting on AMD EPYC CPUs <./notebooks/inference/timestral_amd_cpu_tutorial>`
    * Added :doc:`Zero-shot time-series forecasting on AMD Instinct GPUs <./notebooks/inference/timestral_amd_tutorial>`
    * Added :doc:`Profiling and optimizing an AI agent on AMD Instinct GPUs <./notebooks/inference/agentic_ai_profiling>`
    * See the :doc:`changelog<./changelog>` for the full history of tutorials added.
@@ -58,7 +57,6 @@ public GitHub repository at `<https://github.com/ROCm/gpuaidev>`_.
     * :doc:`Deploy OpenClaw with Qwen3.5 and vLLM <./notebooks/inference/openclaw_vllm>`
     * :doc:`Multi-agent incident triage with OpenClaw <./notebooks/inference/graph_multiagent_openclaw>`
     * :doc:`Profiling and optimizing an AI agent on AMD Instinct GPUs <./notebooks/inference/agentic_ai_profiling>`
-    * :doc:`Zero-shot time-series forecasting on AMD EPYC CPUs <./notebooks/inference/timestral_amd_cpu_tutorial>`
     * :doc:`Zero-shot time-series forecasting on AMD Instinct GPUs <./notebooks/inference/timestral_amd_tutorial>`
 
   .. grid-item-card:: Fine-tuning tutorials

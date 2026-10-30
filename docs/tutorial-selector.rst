@@ -83,7 +83,6 @@ Here are the selected tutorials.
     * :doc:`Deploy OpenClaw with Qwen3.5 and vLLM <./notebooks/inference/openclaw_vllm>`
     * :doc:`Multi-agent incident triage with OpenClaw on AMD Instinct <./notebooks/inference/graph_multiagent_openclaw>`
     * :doc:`Profiling and optimizing an AI agent on AMD Instinct GPUs <./notebooks/inference/agentic_ai_profiling>`
-    * :doc:`Zero-shot time-series forecasting on AMD EPYC CPUs <./notebooks/inference/timestral_amd_cpu_tutorial>`
     * :doc:`Zero-shot time-series forecasting on AMD Instinct GPUs <./notebooks/inference/timestral_amd_tutorial>`
 
     **Fine-tuning tutorials**
@@ -139,7 +138,6 @@ Here are the selected tutorials.
     * :doc:`Deploy OpenClaw with Qwen3.5 and vLLM <./notebooks/inference/openclaw_vllm>`
     * :doc:`Multi-agent incident triage with OpenClaw on AMD Instinct <./notebooks/inference/graph_multiagent_openclaw>`
     * :doc:`Profiling and optimizing an AI agent on AMD Instinct GPUs <./notebooks/inference/agentic_ai_profiling>`
-    * :doc:`Zero-shot time-series forecasting on AMD EPYC CPUs <./notebooks/inference/timestral_amd_cpu_tutorial>`
     * :doc:`Zero-shot time-series forecasting on AMD Instinct GPUs <./notebooks/inference/timestral_amd_tutorial>`
 
 .. selected:: level=all type=fine-tuning
@@ -188,7 +186,6 @@ Here are the selected tutorials.
     * :doc:`Building AI pipelines for voice assistants <./notebooks/inference/voice_pipeline_rag_ollama>`
     * :doc:`DeepSeek-R1 with SGLang <./notebooks/inference/deepseekr1_sglang>`
     * :doc:`Deploy OpenClaw with Qwen3.5 and vLLM <./notebooks/inference/openclaw_vllm>`
-    * :doc:`Zero-shot time-series forecasting on AMD EPYC CPUs <./notebooks/inference/timestral_amd_cpu_tutorial>`
     * :doc:`Zero-shot time-series forecasting on AMD Instinct GPUs <./notebooks/inference/timestral_amd_tutorial>`
 
 .. selected:: level=beginner type=pretraining
