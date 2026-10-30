@@ -18,7 +18,7 @@ Added
 
 *  New inference tutorial:
 
-   * :doc:`Timestral - Zero-Shot Time-Series Forecasting on AMD <./notebooks/inference/timestral_amd_tutorial>`
+   * :doc:`Timestral - Zero-Shot Time-Series Forecasting on AMD <./notebooks/inference/Timestral_Zero-Shot_Time-Series_Forecasting>`
 
 Version 16.0
 ============
