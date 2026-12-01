@@ -28,7 +28,9 @@ concurrency:
 jobs:
   check:
     name: Check CI metadata
-    runs-on: ubuntu-latest
+    # Standard GitHub-hosted runners are blocked by AMD-ROCm-Internal's IP allow
+    # list; route internal runs to the allowlisted org runner instead.
+    runs-on: ${{ github.repository_owner == 'AMD-ROCm-Internal' && 'AMD-ROCm-Internal-dev1' || 'ubuntu-latest' }}
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
