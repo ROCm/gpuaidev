@@ -217,7 +217,7 @@ Here are the selected tutorials.
     * :doc:`Deploy OpenClaw with Qwen3.5 and vLLM <./notebooks/inference/openclaw_vllm>`
     * :doc:`Multi-agent incident triage with OpenClaw on AMD Instinct <./notebooks/inference/graph_multiagent_openclaw>`
     * :doc:`Profiling and optimizing an AI agent on AMD Instinct GPUs <./notebooks/inference/agentic_ai_profiling>`
-    * :doc:`Timestral Zero-Shot Time-Series Forecasting on AMD GPUs and CPUs <./notebooks/inference/Timestral_Zero-Shot_Time-Series_Forecasting>`
+    * :doc:`Timestral zero-shot time-series forecasting on AMD GPUs and CPUs <./notebooks/inference/Timestral_Zero-Shot_Time-Series_Forecasting>`
 
     **Fine-tuning tutorials**
 
@@ -301,7 +301,7 @@ Here are the selected tutorials.
     * :doc:`Deploy OpenClaw with Qwen3.5 and vLLM <./notebooks/inference/openclaw_vllm>`
     * :doc:`Multi-agent incident triage with OpenClaw on AMD Instinct <./notebooks/inference/graph_multiagent_openclaw>`
     * :doc:`Profiling and optimizing an AI agent on AMD Instinct GPUs <./notebooks/inference/agentic_ai_profiling>`
-    * :doc:`Timestral Zero-Shot Time-Series Forecasting on AMD GPUs and CPUs <./notebooks/inference/Timestral_Zero-Shot_Time-Series_Forecasting>`
+    * :doc:`Timestral zero-shot time-series forecasting on AMD GPUs and CPUs <./notebooks/inference/Timestral_Zero-Shot_Time-Series_Forecasting>`
 
     **Fine-tuning tutorials**
 
@@ -364,7 +364,7 @@ Here are the selected tutorials.
     * :doc:`Deploy OpenClaw with Qwen3.5 and vLLM <./notebooks/inference/openclaw_vllm>`
     * :doc:`Multi-agent incident triage with OpenClaw on AMD Instinct <./notebooks/inference/graph_multiagent_openclaw>`
     * :doc:`Profiling and optimizing an AI agent on AMD Instinct GPUs <./notebooks/inference/agentic_ai_profiling>`
-    * :doc:`Timestral Zero-Shot Time-Series Forecasting on AMD GPUs and CPUs <./notebooks/inference/Timestral_Zero-Shot_Time-Series_Forecasting>`
+    * :doc:`Timestral zero-shot time-series forecasting on AMD GPUs and CPUs <./notebooks/inference/Timestral_Zero-Shot_Time-Series_Forecasting>`
 
 .. selected:: level=all type=inference gpu=rx7900xtx
 
@@ -394,7 +394,7 @@ Here are the selected tutorials.
     * :doc:`Deploy OpenClaw with Qwen3.5 and vLLM <./notebooks/inference/openclaw_vllm>`
     * :doc:`Multi-agent incident triage with OpenClaw on AMD Instinct <./notebooks/inference/graph_multiagent_openclaw>`
     * :doc:`Profiling and optimizing an AI agent on AMD Instinct GPUs <./notebooks/inference/agentic_ai_profiling>`
-    * :doc:`Timestral Zero-Shot Time-Series Forecasting on AMD GPUs and CPUs <./notebooks/inference/Timestral_Zero-Shot_Time-Series_Forecasting>`
+    * :doc:`Timestral zero-shot time-series forecasting on AMD GPUs and CPUs <./notebooks/inference/Timestral_Zero-Shot_Time-Series_Forecasting>`
 
 .. selected:: level=all type=fine-tuning gpu=all
 
@@ -492,7 +492,7 @@ Here are the selected tutorials.
     * :doc:`Building AI pipelines for voice assistants <./notebooks/inference/voice_pipeline_rag_ollama>`
     * :doc:`DeepSeek-R1 with SGLang <./notebooks/inference/deepseekr1_sglang>`
     * :doc:`Deploy OpenClaw with Qwen3.5 and vLLM <./notebooks/inference/openclaw_vllm>`
-    * :doc:`Timestral Zero-Shot Time-Series Forecasting on AMD GPUs and CPUs <./notebooks/inference/Timestral_Zero-Shot_Time-Series_Forecasting>`
+    * :doc:`Timestral zero-shot time-series forecasting on AMD GPUs and CPUs <./notebooks/inference/Timestral_Zero-Shot_Time-Series_Forecasting>`
 
     **Pretraining tutorials**
 
@@ -522,7 +522,7 @@ Here are the selected tutorials.
     * :doc:`Building AI pipelines for voice assistants <./notebooks/inference/voice_pipeline_rag_ollama>`
     * :doc:`DeepSeek-R1 with SGLang <./notebooks/inference/deepseekr1_sglang>`
     * :doc:`Deploy OpenClaw with Qwen3.5 and vLLM <./notebooks/inference/openclaw_vllm>`
-    * :doc:`Timestral Zero-Shot Time-Series Forecasting on AMD GPUs and CPUs <./notebooks/inference/Timestral_Zero-Shot_Time-Series_Forecasting>`
+    * :doc:`Timestral zero-shot time-series forecasting on AMD GPUs and CPUs <./notebooks/inference/Timestral_Zero-Shot_Time-Series_Forecasting>`
 
 .. selected:: level=beginner type=all gpu=rx7900xtx
 
@@ -551,7 +551,7 @@ Here are the selected tutorials.
     * :doc:`OCR with vision-language models with vLLM <./notebooks/inference/ocr_vllm>`
     * :doc:`DeepSeek-R1 with SGLang <./notebooks/inference/deepseekr1_sglang>`
     * :doc:`Deploy OpenClaw with Qwen3.5 and vLLM <./notebooks/inference/openclaw_vllm>`
-    * :doc:`Timestral Zero-Shot Time-Series Forecasting on AMD GPUs and CPUs <./notebooks/inference/Timestral_Zero-Shot_Time-Series_Forecasting>`
+    * :doc:`Timestral zero-shot time-series forecasting on AMD GPUs and CPUs <./notebooks/inference/Timestral_Zero-Shot_Time-Series_Forecasting>`
 
     **Pretraining tutorials**
 
@@ -599,7 +599,7 @@ Here are the selected tutorials.
     * :doc:`OCR with vision-language models with vLLM <./notebooks/inference/ocr_vllm>`
     * :doc:`DeepSeek-R1 with SGLang <./notebooks/inference/deepseekr1_sglang>`
     * :doc:`Deploy OpenClaw with Qwen3.5 and vLLM <./notebooks/inference/openclaw_vllm>`
-    * :doc:`Timestral Zero-Shot Time-Series Forecasting on AMD GPUs and CPUs <./notebooks/inference/Timestral_Zero-Shot_Time-Series_Forecasting>`
+    * :doc:`Timestral zero-shot time-series forecasting on AMD GPUs and CPUs <./notebooks/inference/Timestral_Zero-Shot_Time-Series_Forecasting>`
 
 .. selected:: level=beginner type=pretraining gpu=all
 
