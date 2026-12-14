@@ -23,4 +23,4 @@ Explore tutorials for deploying models and building inference workflows on AMD G
 - :doc:`Deploy OpenClaw with Qwen3.5 and vLLM <openclaw_vllm>`
 - :doc:`Multi-agent incident triage with OpenClaw <graph_multiagent_openclaw>`
 - :doc:`Profiling and optimizing an AI agent on AMD Instinct GPUs <agentic_ai_profiling>`
-- :doc:`Timestral - Zero-Shot Time-Series Forecasting on AMD <Timestral_Zero-Shot_Time-Series_Forecasting>`
+- :doc:`Timestral zero-shot time-series forecasting on AMD GPUs and CPUs <Timestral_Zero-Shot_Time-Series_Forecasting>`
