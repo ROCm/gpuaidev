@@ -12,6 +12,7 @@ AI Developer Hub release history
    :header: "Version","Release date"
    :widths: 10, 30
 
+   "`18.0 <https://rocm.docs.amd.com/projects/ai-developer-hub/en/v18.0/>`_", "December 16, 2026"
    "`17.0 <https://rocm.docs.amd.com/projects/ai-developer-hub/en/v17.0/>`_", "November 6, 2026"
    "`16.0 <https://rocm.docs.amd.com/projects/ai-developer-hub/en/v16.0/>`_", "September 28, 2026"
    "`15.0 <https://rocm.docs.amd.com/projects/ai-developer-hub/en/v15.0/>`_", "August 20, 2026"

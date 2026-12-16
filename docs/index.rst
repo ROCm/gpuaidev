@@ -13,8 +13,7 @@ It leverages popular machine learning frameworks on AMD GPUs.
 
 .. admonition:: What's New
 
-   * Added :doc:`Training a MicroDuck walking policy with reinforcement learning <./notebooks/fine_tune/microduck_lab_standalone>`
-   * Added a minimum GPU filter to the :doc:`tutorial selector <./tutorial-selector>` to help you find tutorials compatible with your hardware.
+   * Added :doc:`Timestral zero-shot time-series forecasting on AMD GPUs and CPUs <./notebooks/inference/Timestral_Zero-Shot_Time-Series_Forecasting>`
    * See the :doc:`changelog<./changelog>` for the full history of tutorials added.
 
 These tutorials are organized into four main categories:
@@ -57,6 +56,7 @@ public GitHub repository at `<https://github.com/ROCm/gpuaidev>`_.
     * :doc:`Deploy OpenClaw with Qwen3.5 and vLLM <./notebooks/inference/openclaw_vllm>`
     * :doc:`Multi-agent incident triage with OpenClaw <./notebooks/inference/graph_multiagent_openclaw>`
     * :doc:`Profiling and optimizing an AI agent on AMD Instinct GPUs <./notebooks/inference/agentic_ai_profiling>`
+    * :doc:`Timestral zero-shot time-series forecasting on AMD GPUs and CPUs <./notebooks/inference/Timestral_Zero-Shot_Time-Series_Forecasting>`
 
   .. grid-item-card:: Fine-tuning tutorials
 
