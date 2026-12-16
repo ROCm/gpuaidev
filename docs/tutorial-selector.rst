@@ -8,9 +8,9 @@
 AI Developer Hub tutorial selector
 ******************************************
 
-Select a knowledge level, tutorial type, and minimum GPU to filter the    
-tutorials below. The minimum GPU is the least powerful GPU a tutorial requires; more 
-powerful AMD GPUs will also work.      
+Select a knowledge level, tutorial type, and minimum GPU to filter the
+tutorials below. The minimum GPU is the least powerful GPU a tutorial requires; more
+powerful AMD GPUs will also work.
 
 
 .. selector:: Knowledge level
