@@ -14,6 +14,8 @@ It leverages popular machine learning frameworks on AMD GPUs.
 .. admonition:: What's New
 
    * Added :doc:`Timestral zero-shot time-series forecasting on AMD GPUs and CPUs <./notebooks/inference/Timestral_Zero-Shot_Time-Series_Forecasting>`
+   * Added :doc:`Training a MicroDuck walking policy with reinforcement learning <./notebooks/fine_tune/microduck_lab_standalone>`
+   * Added a minimum GPU filter to the :doc:`tutorial selector <./tutorial-selector>` to help you find tutorials compatible with your hardware.
    * See the :doc:`changelog<./changelog>` for the full history of tutorials added.
 
 These tutorials are organized into four main categories:

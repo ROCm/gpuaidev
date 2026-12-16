@@ -26,7 +26,7 @@ extensions = [
 
 external_toc_path = "./sphinx/_toc.yml"
 external_projects_current_project = "gpuaidev"
-
+external_projects_remote_repository=""
 
 html_theme = "rocm_docs_theme"
 html_theme_options = {"flavor": "ai-developer-hub"}
