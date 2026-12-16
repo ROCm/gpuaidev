@@ -55,6 +55,8 @@ subtrees:
         title: Multi-agent incident triage with OpenClaw
       - file: notebooks/inference/agentic_ai_profiling.ipynb
         title: Profiling and optimizing an AI agent on AMD Instinct GPUs
+      - file: notebooks/inference/Timestral_Zero-Shot_Time-Series_Forecasting.ipynb
+        title: Timestral zero-shot time-series forecasting on AMD GPUs and CPUs
 
     - file: notebooks/fine_tune/index.rst
       title: Fine-tuning tutorials

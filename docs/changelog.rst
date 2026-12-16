@@ -10,6 +10,16 @@ Changelog for the AI Developer Hub
 
 AI developer tutorials are available at the :doc:`AI Developer Hub <./index>`.
 
+Version 18.0
+============
+
+Added
+------
+
+*  New inference tutorial:
+
+   * :doc:`Timestral zero-shot time-series forecasting on AMD GPUs and CPUs <./notebooks/inference/Timestral_Zero-Shot_Time-Series_Forecasting>`
+
 Version 17.0
 ============
 
